@@ -9,7 +9,7 @@ export function laggTill(korg: KorgRad[], id: number | string): KorgRad[] {
       rad.id === id ? { ...rad, antal: rad.antal + 1 } : rad,
     );
   }
-  return [...korg, { id, antal: 1 }];
+  return [...korg, { id: Number(id), antal: 1 }];
 }
 
 export function taBort(korg: KorgRad[], id: number | string): KorgRad[] {
