@@ -27,11 +27,14 @@ Antal buggar jag hittade i omgång 1: 3
 
 Tid start: \_**\_ Tid slut: \_\_**
 
-| #   | Symptom eller misstanke | Fil och rad | Bekräftat med test eller DevTools? | Rättad? |
-| --- | ----------------------- | ----------- | ---------------------------------- | ------- |
-| 1   |                         |             |                                    |         |
+| #   | Symptom eller misstanke                        | Fil och rad  | Bekräftat med test eller DevTools? | Rättad? |
+| --- | ---------------------------------------------- | ------------ | ---------------------------------- | ------- |
+| 1   | Format price shows to digits for integer value | pris.ts : 3  | test                               |         |
+| 2   | 'helg' is always true                          | tider.ts : 5 | test                               |         |
+| 3   | Original list is modified                      | krog.ts : 15 | test                               |         |
+| 4   | Total price calculation is incorrect           | korg.ts : 24 | test                               |         |
 
-Antal nya buggar jag hittade i omgång 2:
+Antal nya buggar jag hittade i omgång 2: 4
 
 ## Så hittade jag dem (strategi)
 
