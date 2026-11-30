@@ -5,7 +5,9 @@ import type { Ratt, KorgRad } from "./typer";
 export function laggTill(korg: KorgRad[], id: number | string): KorgRad[] {
   const finns = korg.find((rad) => rad.id === id);
   if (finns) {
-    return korg.map((rad) => (rad.id === id ? { ...rad, antal: rad.antal + 1 } : rad));
+    return korg.map((rad) =>
+      rad.id === id ? { ...rad, antal: rad.antal + 1 } : rad,
+    );
   }
   return [...korg, { id, antal: 1 }];
 }
@@ -21,7 +23,7 @@ export function totalPris(korg: KorgRad[], meny: Ratt[]): number {
   for (const rad of korg) {
     const ratt = meny.find((r) => r.id === rad.id);
     if (ratt) {
-      summa += ratt.pris;
+      summa += ratt.pris * rad.antal;
     }
   }
   return summa;
