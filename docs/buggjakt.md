@@ -15,11 +15,13 @@ Step 1:
 
 Tid start: \_**\_ Tid slut: \_\_**
 
-| #   | Symptom (vad såg du?) | Fil och rad | Hur hittade du den? (test, DevTools, läsning) | Rättad? |
-| --- | --------------------- | ----------- | --------------------------------------------- | ------- |
-| 1   |                       |             |                                               |         |
+| #   | Symptom (vad såg du?)                              | Fil och rad   | Hur hittade du den? (test, DevTools, läsning) | Rättad? |
+| --- | -------------------------------------------------- | ------------- | --------------------------------------------- | ------- |
+| 1   | Showing wrong content with Bara vegetariskt filter | filter.ts : 5 | reading                                       |         |
+| 2   | Type error                                         | korg.ts : 10  | reading                                       |         |
+| 3   | Wrong 'Lagt i korgen' at the bottom of the page    | main.ts : 42  | reading                                       |         |
 
-Antal buggar jag hittade i omgång 1:
+Antal buggar jag hittade i omgång 1: 3
 
 ## Omgång 2: läs koden (20 minuter)
 
